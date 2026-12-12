@@ -1,5 +1,7 @@
 # Project NIB (Neural Ink Biometrics)
 
+[![DOI](https://zenodo.org/badge/github/1493955455.svg)](https://doi.org/10.5281/zenodo.25126667)
+
 A Python toolkit for handwritten text recognition (HTR) and handwriting style analysis, starting with line-level handwriting transcription powered by **TrOCR** (`microsoft/trocr-large-handwritten` and `microsoft/trocr-base-handwritten`).
 
 ## Features
